@@ -2,4 +2,6 @@ FooGame is simplified form of the board game Tak by Cheapass Games. The game can
 
 The game was designed to be simply expandable by other developers. More details can be found in the Documentation file. 
 
+Below is a sample of the gameplay:
+
 ![](https://github.com/BluEyedTree/FooGame/blob/master/GamePlay.jpg)
